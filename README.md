@@ -36,7 +36,7 @@ Deterministic AI-assisted Quality Assurance (QA) audit agent for radiation thera
 - Audits beam parameters, AAPM TG-263 structure naming compliance, and OAR dose constraints against YAML clinical protocols (RTOG 0813 Lung SBRT, EMBRACE-II Cervix EBRT, RTOG 1016 Head & Neck IMRT) into a schema-enforced `QAAuditReport`
 - Includes PHI-safe local directory sandboxing with dynamic ROI allowlisting, synthetic DICOM test data generation, a Streamlit dashboard, and automated Pytest CI
 
-[Code](https://github.com/MLwithDyy/rt-qa-agent)
+[Code](https://github.com/MLwithDyy/rt-qa-agent) | [Live demo](https://adaptive-radiotherapy-ncjaqvdbk5uqezpj9cjyba.streamlit.app/)
 
 ### [Pneumonia chest X-ray classifier](https://github.com/MLwithDyy/pneumonia-cxr)
 
