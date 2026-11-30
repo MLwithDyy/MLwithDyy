@@ -28,6 +28,16 @@ Local, read-only Model Context Protocol (MCP) server that lets AI agents inspect
 
 [Code](https://github.com/MLwithDyy/rt-imaging-mcp) | [PyPI](https://pypi.org/project/rt-imaging-mcp/)
 
+### [rt-qa-agent](https://github.com/MLwithDyy/rt-qa-agent)
+
+Deterministic AI-assisted Quality Assurance (QA) audit agent for radiation therapy treatment plans (RTPLAN, RTSTRUCT, RTDOSE), built on top of `rt-imaging-mcp`.
+
+- Zero LLM arithmetic: DVH metrics (D95, D0.03cc, V20Gy) are computed deterministically by `rt-imaging-mcp` and threshold comparisons are executed strictly in Python via Pydantic AI tools
+- Audits beam parameters, AAPM TG-263 structure naming compliance, and OAR dose constraints against YAML clinical protocols (RTOG 0813 Lung SBRT, EMBRACE-II Cervix EBRT, RTOG 1016 Head & Neck IMRT) into a schema-enforced `QAAuditReport`
+- Includes PHI-safe local directory sandboxing with dynamic ROI allowlisting, synthetic DICOM test data generation, a Streamlit dashboard, and automated Pytest CI
+
+[Code](https://github.com/MLwithDyy/rt-qa-agent)
+
 ### [Pneumonia chest X-ray classifier](https://github.com/MLwithDyy/pneumonia-cxr)
 
 ResNet50 classifier for pediatric chest X-rays, with a live demo that runs entirely in the browser.
