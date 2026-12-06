@@ -4,7 +4,7 @@
 
 <h1 align="center">Hi there 👋, I'm Mahdy Firmansyah</h1>
 
-<h3 align="center">Physics student (Medical Physics) building machine learning for medical imaging and health tech</h3>
+<h3 align="center">Physics graduate (Medical Physics) building machine learning for medical imaging and health tech</h3>
 
 <p align="center">Based in Banjarmasin, Indonesia. Open to junior roles in data science, machine learning and AI engineering, especially in health tech.</p>
 
@@ -14,7 +14,7 @@
 
 ## About
 
-I study medical physics at Universitas Lambung Mangkurat (B.Sc. Physics, graduating 2026) and teach myself to ship machine learning that is tested honestly: patient-level data splits, confidence intervals and robustness checks rather than a single accuracy number. I completed the Machine Learning cohort of the Asah program 2025 by Dicoding and Accenture, and did a medical physics internship at RSUD Ulin.
+I graduated in 2026 with a B.Sc. in Physics (Medical Physics focus) from Universitas Lambung Mangkurat, and I teach myself to ship machine learning that is tested honestly: patient-level data splits, confidence intervals and robustness checks rather than a single accuracy number. I completed the Machine Learning cohort of the Asah program 2025 by Dicoding and Accenture, and did a medical physics internship at RSUD Ulin.
 
 ## Featured project
 
